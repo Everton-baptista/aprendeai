@@ -1,1 +1,5 @@
-# aprendeai
+Uma plataforma inteligente de apoio à aprendizagem que utiliza uma arquitetura multiagente de inteligência artificial para transformar planos de aula e materiais didáticos em cenários interativos, simulações e discussões em tempo real, conduzidas por uma facilitadora agêntica.
+
+A solução permite que o professor disponibilize seu plano de aula, objetivos pedagógicos e materiais de referência, como apresentações, documentos, artigos, vídeos e outros conteúdos educacionais. A partir dessas informações, os agentes de IA interpretam o contexto pedagógico, identificam os conceitos fundamentais e estruturam experiências de aprendizagem alinhadas aos objetivos definidos pelo professor.
+
+Um dos principais diferenciais da solução é que os agentes são especializados, configurados e aprimorados para suas respectivas funções, utilizando modelos de inteligência artificial adaptados ao contexto educacional. Sua execução ocorre localmente, em infraestrutura própria ou em dispositivos e servidores controlados pela instituição de ensino, reduzindo a dependência de serviços externos de IA, aumentando o controle sobre os dados e permitindo maior autonomia operacional.
